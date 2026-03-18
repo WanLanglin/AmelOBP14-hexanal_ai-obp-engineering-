@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# LaTeX build files
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large binary files (keep PNGs but ignore GNINA binary)
+phase0_validation/gnina
+
+# Conda
+*.conda
+
+# Temp
+*.tmp

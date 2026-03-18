@@ -1,0 +1,312 @@
+[
+  {
+    "id": "T0.2_s177",
+    "n_mut": 7,
+    "mpnn_score": 1.5195,
+    "plddt": 90.2,
+    "hexanal_vina": -4.35,
+    "pocket_mutation_str": "I50L+I56V+V71I+V104M+V107I+K111V+M113L",
+    "seq": "MTIEELKTRLHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNFNVLDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVTLKSVDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.3_s56",
+    "n_mut": 7,
+    "mpnn_score": 1.5192,
+    "plddt": 89.8,
+    "hexanal_vina": -4.34,
+    "pocket_mutation_str": "L10I+V71I+V104M+V107I+K111V+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECILKNFNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVTLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.3_s16",
+    "n_mut": 8,
+    "mpnn_score": 1.5146,
+    "plddt": 89.3,
+    "hexanal_vina": -4.32,
+    "pocket_mutation_str": "L10I+I50V+V71I+V104M+V107I+K111V+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECVLKNFNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVTLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.2_s136",
+    "n_mut": 10,
+    "mpnn_score": 1.5191,
+    "plddt": 88.3,
+    "hexanal_vina": -4.31,
+    "pocket_mutation_str": "L10I+I50L+I56V+V71F+V104M+V107I+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNFNVLDKNNVFKPQGIKAFMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.3_s45",
+    "n_mut": 8,
+    "mpnn_score": 1.5193,
+    "plddt": 89.5,
+    "hexanal_vina": -4.2,
+    "pocket_mutation_str": "L10I+V71I+V104M+V107I+K111I+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECILKNFNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYISLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s12",
+    "n_mut": 10,
+    "mpnn_score": 1.51,
+    "plddt": 88.9,
+    "hexanal_vina": -4.18,
+    "pocket_mutation_str": "L10I+I50L+F54W+V71I+V104M+V107I+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNWNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s66",
+    "n_mut": 9,
+    "mpnn_score": 1.5205,
+    "plddt": 89.9,
+    "hexanal_vina": -4.18,
+    "pocket_mutation_str": "L10I+I50L+V71I+V104M+V107I+K111I+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNFNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYISLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.3_s92",
+    "n_mut": 7,
+    "mpnn_score": 1.5104,
+    "plddt": 90.0,
+    "hexanal_vina": -4.14,
+    "pocket_mutation_str": "I50L+V71I+V104M+V107I+K111V+M113I+V116I",
+    "seq": "MTIEELKTRLHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNFNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVTIKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.3_s71",
+    "n_mut": 11,
+    "mpnn_score": 1.52,
+    "plddt": 88.9,
+    "hexanal_vina": -4.14,
+    "pocket_mutation_str": "L10I+I50L+F54W+I56V+V71I+V104M+V107I+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNWNVLDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.2_s83",
+    "n_mut": 10,
+    "mpnn_score": 1.5033,
+    "plddt": 88.5,
+    "hexanal_vina": -4.13,
+    "pocket_mutation_str": "L10I+I50L+F54W+I56V+V71I+V104M+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNWNVLDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCVSKYVSLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s2",
+    "n_mut": 7,
+    "mpnn_score": 1.5074,
+    "plddt": 89.8,
+    "hexanal_vina": -4.11,
+    "pocket_mutation_str": "I50L+V71I+V104M+V107I+K111V+T112S+M113I",
+    "seq": "MTIEELKTRLHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNFNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSIKSVDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s21",
+    "n_mut": 6,
+    "mpnn_score": 1.5163,
+    "plddt": 89.5,
+    "hexanal_vina": -4.08,
+    "pocket_mutation_str": "V71I+V104M+V107I+K111V+T112S+M113I",
+    "seq": "MTIEELKTRLHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECILKNFNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSIKSVDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.2_s183",
+    "n_mut": 8,
+    "mpnn_score": 1.5031,
+    "plddt": 89.7,
+    "hexanal_vina": -4.05,
+    "pocket_mutation_str": "I50L+V71I+V104M+V107I+K111I+T112S+M113I+V116I",
+    "seq": "MTIEELKTRLHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNFNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYISIKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s83",
+    "n_mut": 10,
+    "mpnn_score": 1.5062,
+    "plddt": 84.0,
+    "hexanal_vina": -4.03,
+    "pocket_mutation_str": "L10I+I50L+F54R+V71F+V104M+V107I+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNRNILDKNNVFKPQGIKAFMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s4",
+    "n_mut": 8,
+    "mpnn_score": 1.5196,
+    "plddt": 90.2,
+    "hexanal_vina": -3.95,
+    "pocket_mutation_str": "L10I+I50L+V71I+V104M+V107I+K111V+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNFNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVTLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s58",
+    "n_mut": 9,
+    "mpnn_score": 1.513,
+    "plddt": 87.6,
+    "hexanal_vina": -3.92,
+    "pocket_mutation_str": "L10I+I50F+F54L+V104M+V107I+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECFLKNLNILDKNNVFKPQGIKAVMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s33",
+    "n_mut": 8,
+    "mpnn_score": 1.5149,
+    "plddt": 85.9,
+    "hexanal_vina": -3.71,
+    "pocket_mutation_str": "L10I+F54W+V71I+V104M+V107I+K111V+T112S+M113L",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECILKNWNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSVDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.3_s77",
+    "n_mut": 9,
+    "mpnn_score": 1.514,
+    "plddt": 84.3,
+    "hexanal_vina": -3.59,
+    "pocket_mutation_str": "L10I+I50F+F54R+V71F+V104M+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECFLKNRNILDKNNVFKPQGIKAFMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCVSKYVSLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.3_s32",
+    "n_mut": 6,
+    "mpnn_score": 1.5137,
+    "plddt": 88.8,
+    "hexanal_vina": -3.55,
+    "pocket_mutation_str": "F54L+V104M+V107I+K111V+T112S+M113I",
+    "seq": "MTIEELKTRLHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECILKNLNILDKNNVFKPQGIKAVMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSIKSVDFL",
+    "status": "OK"
+  },
+  {
+    "id": "wildtype",
+    "n_mut": 0,
+    "mpnn_score": 0,
+    "plddt": 82.6,
+    "hexanal_vina": -3.33,
+    "pocket_mutation_str": "WT",
+    "seq": "MTIEELKTRLHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECILKNFNILDKNNVFKPQGIKAVMELLIDENSVKQLVSDCSTISEENPHLKASKLVQCVSKYKTMKSVDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.2_s172",
+    "n_mut": 10,
+    "mpnn_score": 1.518,
+    "plddt": 87.6,
+    "hexanal_vina": -2.84,
+    "pocket_mutation_str": "L10I+I50L+F54R+V71I+V104M+V107I+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNRNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.3_s36",
+    "n_mut": 9,
+    "mpnn_score": 1.5041,
+    "plddt": 88.8,
+    "hexanal_vina": -2.77,
+    "pocket_mutation_str": "L10I+I50L+F54R+V71I+V104M+V107I+K111V+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNRNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVTLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s170",
+    "n_mut": 10,
+    "mpnn_score": 1.4943,
+    "plddt": 85.3,
+    "hexanal_vina": -2.21,
+    "pocket_mutation_str": "L10I+I50F+F54W+V71F+V104M+V107I+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECFLKNWNILDKNNVFKPQGIKAFMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.2_s8",
+    "n_mut": 11,
+    "mpnn_score": 1.5201,
+    "plddt": 85.6,
+    "hexanal_vina": -2.2,
+    "pocket_mutation_str": "L10I+I50F+F54W+I56V+V71F+V104M+V107I+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECFLKNWNVLDKNNVFKPQGIKAFMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s48",
+    "n_mut": 9,
+    "mpnn_score": 1.5043,
+    "plddt": 85.3,
+    "hexanal_vina": -1.94,
+    "pocket_mutation_str": "L10I+F54W+V71I+V104M+V107I+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECILKNWNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s3",
+    "n_mut": 9,
+    "mpnn_score": 1.5048,
+    "plddt": 88.6,
+    "hexanal_vina": -1.19,
+    "pocket_mutation_str": "L10I+I50F+F54W+V71I+V104M+V107I+K111V+T112S+M113L",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECFLKNWNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSVDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.2_s178",
+    "n_mut": 8,
+    "mpnn_score": 1.5073,
+    "plddt": 82.8,
+    "hexanal_vina": -0.21,
+    "pocket_mutation_str": "I50V+F54R+V71I+V104M+V107I+K111V+T112S+M113L",
+    "seq": "MTIEELKTRLHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECVLKNRNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSVDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.2_s45",
+    "n_mut": 8,
+    "mpnn_score": 1.5186,
+    "plddt": 89.1,
+    "hexanal_vina": -0.03,
+    "pocket_mutation_str": "L10I+I50L+I56V+V71I+V104M+K111V+T112S+M113L",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECLLKNFNVLDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCVSKYVSLKSVDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.2_s187",
+    "n_mut": 10,
+    "mpnn_score": 1.5068,
+    "plddt": 88.2,
+    "hexanal_vina": 1.08,
+    "pocket_mutation_str": "L10F+I50F+F54L+V71I+V104M+V107I+K111V+T112S+M113I+V116I",
+    "seq": "MTIEELKTRFHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECFLKNLNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSIKSIDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.3_s86",
+    "n_mut": 7,
+    "mpnn_score": 1.5053,
+    "plddt": 89.0,
+    "hexanal_vina": 1.21,
+    "pocket_mutation_str": "L10I+I50F+V71I+V104M+K111V+T112S+M113L",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECFLKNFNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCVSKYVSLKSVDFL",
+    "status": "OK"
+  },
+  {
+    "id": "T0.1_s1",
+    "n_mut": 9,
+    "mpnn_score": 1.5167,
+    "plddt": 89.1,
+    "hexanal_vina": 3.77,
+    "pocket_mutation_str": "L10I+I50F+V71I+V104M+V107I+K111V+T112S+M113L+V116I",
+    "seq": "MTIEELKTRIHTEQSVCKTETGIDQQKANDVIEGNIDVEDKKVQLYCECFLKNFNILDKNNVFKPQGIKAIMELLIDENSVKQLVSDCSTISEENPHLKASKLMQCISKYVSLKSIDFL",
+    "status": "OK"
+  }
+]

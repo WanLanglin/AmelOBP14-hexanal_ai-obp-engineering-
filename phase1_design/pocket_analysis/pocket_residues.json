@@ -1,0 +1,112 @@
+{
+  "protein": "AmelOBP14",
+  "pdb": "3S0D",
+  "chain": "A",
+  "core_pocket_residues": [
+    10,
+    50,
+    51,
+    54,
+    56,
+    71,
+    72,
+    75,
+    104,
+    107,
+    108,
+    111,
+    112,
+    113,
+    116
+  ],
+  "extended_pocket_residues": [
+    10,
+    50,
+    51,
+    54,
+    56,
+    68,
+    71,
+    72,
+    75,
+    103,
+    104,
+    107,
+    108,
+    111,
+    112,
+    113,
+    116
+  ],
+  "residue_details": {
+    "111": {
+      "resname": "LYS",
+      "min_dist": 2.59
+    },
+    "104": {
+      "resname": "VAL",
+      "min_dist": 4.0
+    },
+    "54": {
+      "resname": "PHE",
+      "min_dist": 3.95
+    },
+    "56": {
+      "resname": "ILE",
+      "min_dist": 3.16
+    },
+    "107": {
+      "resname": "VAL",
+      "min_dist": 3.54
+    },
+    "113": {
+      "resname": "MET",
+      "min_dist": 3.53
+    },
+    "75": {
+      "resname": "LEU",
+      "min_dist": 3.42
+    },
+    "108": {
+      "resname": "SER",
+      "min_dist": 3.2
+    },
+    "50": {
+      "resname": "ILE",
+      "min_dist": 3.87
+    },
+    "71": {
+      "resname": "VAL",
+      "min_dist": 3.56
+    },
+    "51": {
+      "resname": "LEU",
+      "min_dist": 4.42
+    },
+    "116": {
+      "resname": "VAL",
+      "min_dist": 4.09
+    },
+    "10": {
+      "resname": "LEU",
+      "min_dist": 4.39
+    },
+    "72": {
+      "resname": "MET",
+      "min_dist": 3.9
+    },
+    "112": {
+      "resname": "THR",
+      "min_dist": 3.39
+    },
+    "103": {
+      "resname": "LEU",
+      "min_dist": 4.98
+    },
+    "68": {
+      "resname": "ILE",
+      "min_dist": 3.43
+    }
+  },
+  "design_strategy": "Redesign core pocket residues to enhance hexanal binding"
+}

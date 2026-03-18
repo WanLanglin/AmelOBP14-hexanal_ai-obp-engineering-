@@ -1,0 +1,74 @@
+{
+  "wildtype": {
+    "hexanal": -3.45,
+    "nonanal": -4.72,
+    "heptanal": -3.52,
+    "pentanal": -3.03,
+    "eugenol": -5.37,
+    "geraniol": -5.14,
+    "ethanol": -2.01,
+    "acetone": -2.52,
+    "acetic_acid": -2.7,
+    "isoprene": -3.08
+  },
+  "T0.2_s177": {
+    "hexanal": -3.78,
+    "nonanal": -1.49,
+    "heptanal": -4.08,
+    "pentanal": -1.34,
+    "eugenol": 8.5,
+    "geraniol": -0.34,
+    "ethanol": 2.8,
+    "acetone": -0.75,
+    "acetic_acid": -0.86,
+    "isoprene": -3.27
+  },
+  "T0.3_s56": {
+    "hexanal": -4.21,
+    "nonanal": 5.99,
+    "heptanal": -4.66,
+    "pentanal": -3.98,
+    "eugenol": 2.84,
+    "geraniol": -4.05,
+    "ethanol": -0.71,
+    "acetone": -2.87,
+    "acetic_acid": 1.27,
+    "isoprene": -3.96
+  },
+  "T0.3_s16": {
+    "hexanal": -4.34,
+    "nonanal": 6.8,
+    "heptanal": -4.63,
+    "pentanal": -3.97,
+    "eugenol": 1.39,
+    "geraniol": -4.15,
+    "ethanol": -0.89,
+    "acetone": -2.73,
+    "acetic_acid": -1.22,
+    "isoprene": -3.9
+  },
+  "T0.2_s136": {
+    "hexanal": -4.24,
+    "nonanal": 0.99,
+    "heptanal": 0.4,
+    "pentanal": -4.11,
+    "eugenol": 2.75,
+    "geraniol": 2.05,
+    "ethanol": -2.05,
+    "acetone": -3.04,
+    "acetic_acid": -1.06,
+    "isoprene": -4.44
+  },
+  "T0.3_s45": {
+    "hexanal": -4.21,
+    "nonanal": 4.18,
+    "heptanal": -4.49,
+    "pentanal": -3.73,
+    "eugenol": 17.7,
+    "geraniol": -3.4,
+    "ethanol": 0.85,
+    "acetone": -2.39,
+    "acetic_acid": 7.03,
+    "isoprene": -3.77
+  }
+}

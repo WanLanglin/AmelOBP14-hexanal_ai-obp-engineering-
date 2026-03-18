@@ -1,0 +1,398 @@
+[
+  {
+    "name": "cadaverine",
+    "desc": "\u98df\u54c1\u8150\u8d25\u6807\u5fd7\u7269 (5C diamine)",
+    "smiles": "NCCCCCN",
+    "best_vina": -3.29,
+    "best_cnn_score": -0.05,
+    "best_cnn_affinity": 0.5491,
+    "n_poses": 9,
+    "all_poses": [
+      {
+        "mode": 1,
+        "vina": -3.29,
+        "cnn_score": -0.05,
+        "cnn_affinity": 0.5491
+      },
+      {
+        "mode": 2,
+        "vina": -3.51,
+        "cnn_score": -0.08,
+        "cnn_affinity": 0.5226
+      },
+      {
+        "mode": 3,
+        "vina": -3.63,
+        "cnn_score": -0.03,
+        "cnn_affinity": 0.5111
+      },
+      {
+        "mode": 4,
+        "vina": -3.65,
+        "cnn_score": -0.04,
+        "cnn_affinity": 0.5029
+      },
+      {
+        "mode": 5,
+        "vina": -3.49,
+        "cnn_score": -0.08,
+        "cnn_affinity": 0.4915
+      },
+      {
+        "mode": 6,
+        "vina": -3.71,
+        "cnn_score": -0.04,
+        "cnn_affinity": 0.4661
+      },
+      {
+        "mode": 7,
+        "vina": -3.62,
+        "cnn_score": -0.06,
+        "cnn_affinity": 0.4641
+      },
+      {
+        "mode": 8,
+        "vina": -3.39,
+        "cnn_score": -0.08,
+        "cnn_affinity": 0.4541
+      },
+      {
+        "mode": 9,
+        "vina": -3.37,
+        "cnn_score": -0.37,
+        "cnn_affinity": 0.448
+      }
+    ],
+    "status": "OK"
+  },
+  {
+    "name": "putrescine",
+    "desc": "\u98df\u54c1\u8150\u8d25\u6807\u5fd7\u7269 (4C diamine)",
+    "smiles": "NCCCCN",
+    "best_vina": 3.93,
+    "best_cnn_score": -0.03,
+    "best_cnn_affinity": 0.69,
+    "n_poses": 9,
+    "all_poses": [
+      {
+        "mode": 1,
+        "vina": 3.93,
+        "cnn_score": -0.03,
+        "cnn_affinity": 0.69
+      },
+      {
+        "mode": 2,
+        "vina": -3.33,
+        "cnn_score": -0.04,
+        "cnn_affinity": 0.5575
+      },
+      {
+        "mode": 3,
+        "vina": -3.01,
+        "cnn_score": -0.25,
+        "cnn_affinity": 0.5527
+      },
+      {
+        "mode": 4,
+        "vina": -3.28,
+        "cnn_score": -0.08,
+        "cnn_affinity": 0.5415
+      },
+      {
+        "mode": 5,
+        "vina": -3.24,
+        "cnn_score": -0.04,
+        "cnn_affinity": 0.5409
+      },
+      {
+        "mode": 6,
+        "vina": -3.34,
+        "cnn_score": -0.05,
+        "cnn_affinity": 0.5361
+      },
+      {
+        "mode": 7,
+        "vina": -3.2,
+        "cnn_score": -0.17,
+        "cnn_affinity": 0.5252
+      },
+      {
+        "mode": 8,
+        "vina": -3.04,
+        "cnn_score": 0.01,
+        "cnn_affinity": 0.5235
+      },
+      {
+        "mode": 9,
+        "vina": -3.12,
+        "cnn_score": -0.01,
+        "cnn_affinity": 0.5139
+      }
+    ],
+    "status": "OK"
+  },
+  {
+    "name": "eugenol",
+    "desc": "\u5df2\u77e5\u7ed3\u5408\u7269 (\u4e01\u9999\u915a)",
+    "smiles": "COc1cc(CC=C)ccc1O",
+    "best_vina": -6.98,
+    "best_cnn_score": -0.16,
+    "best_cnn_affinity": 0.7443,
+    "n_poses": 9,
+    "all_poses": [
+      {
+        "mode": 1,
+        "vina": -6.98,
+        "cnn_score": -0.16,
+        "cnn_affinity": 0.7443
+      },
+      {
+        "mode": 2,
+        "vina": 10.69,
+        "cnn_score": -0.22,
+        "cnn_affinity": 0.5855
+      },
+      {
+        "mode": 3,
+        "vina": -6.0,
+        "cnn_score": -0.21,
+        "cnn_affinity": 0.5662
+      },
+      {
+        "mode": 4,
+        "vina": -4.52,
+        "cnn_score": 1.58,
+        "cnn_affinity": 0.5219
+      },
+      {
+        "mode": 5,
+        "vina": -6.8,
+        "cnn_score": -0.15,
+        "cnn_affinity": 0.5069
+      },
+      {
+        "mode": 6,
+        "vina": -5.59,
+        "cnn_score": 0.01,
+        "cnn_affinity": 0.4994
+      },
+      {
+        "mode": 7,
+        "vina": -5.83,
+        "cnn_score": -0.16,
+        "cnn_affinity": 0.4923
+      },
+      {
+        "mode": 8,
+        "vina": -6.49,
+        "cnn_score": -0.13,
+        "cnn_affinity": 0.4817
+      },
+      {
+        "mode": 9,
+        "vina": -5.9,
+        "cnn_score": -0.14,
+        "cnn_affinity": 0.4815
+      }
+    ],
+    "status": "OK"
+  },
+  {
+    "name": "citralva",
+    "desc": "\u5df2\u77e5\u7ed3\u5408\u7269 (\u67d1\u6a58\u9999)",
+    "smiles": "CC(=CCCC(=CC#N)C)C",
+    "best_vina": -6.19,
+    "best_cnn_score": 0.51,
+    "best_cnn_affinity": 0.6871,
+    "n_poses": 9,
+    "all_poses": [
+      {
+        "mode": 1,
+        "vina": -6.19,
+        "cnn_score": 0.51,
+        "cnn_affinity": 0.6871
+      },
+      {
+        "mode": 2,
+        "vina": -5.71,
+        "cnn_score": -0.39,
+        "cnn_affinity": 0.6333
+      },
+      {
+        "mode": 3,
+        "vina": -5.87,
+        "cnn_score": -0.38,
+        "cnn_affinity": 0.6244
+      },
+      {
+        "mode": 4,
+        "vina": -6.03,
+        "cnn_score": -0.34,
+        "cnn_affinity": 0.6206
+      },
+      {
+        "mode": 5,
+        "vina": -6.08,
+        "cnn_score": -0.35,
+        "cnn_affinity": 0.5742
+      },
+      {
+        "mode": 6,
+        "vina": -5.8,
+        "cnn_score": -0.23,
+        "cnn_affinity": 0.5124
+      },
+      {
+        "mode": 7,
+        "vina": -5.46,
+        "cnn_score": 0.29,
+        "cnn_affinity": 0.5117
+      },
+      {
+        "mode": 8,
+        "vina": -5.9,
+        "cnn_score": -0.71,
+        "cnn_affinity": 0.5093
+      },
+      {
+        "mode": 9,
+        "vina": -5.77,
+        "cnn_score": -0.41,
+        "cnn_affinity": 0.5076
+      }
+    ],
+    "status": "OK"
+  },
+  {
+    "name": "1-NPN",
+    "desc": "\u8367\u5149\u63a2\u9488 (\u5df2\u77e5\u7ed3\u5408\u7269)",
+    "smiles": "c1ccc2c(c1)ccc1ccccc1N2",
+    "best_vina": 7.72,
+    "best_cnn_score": 0.0,
+    "best_cnn_affinity": 0.6446,
+    "n_poses": 9,
+    "all_poses": [
+      {
+        "mode": 1,
+        "vina": 7.72,
+        "cnn_score": 0.0,
+        "cnn_affinity": 0.6446
+      },
+      {
+        "mode": 2,
+        "vina": 0.88,
+        "cnn_score": 0.0,
+        "cnn_affinity": 0.6221
+      },
+      {
+        "mode": 3,
+        "vina": -1.16,
+        "cnn_score": 0.0,
+        "cnn_affinity": 0.5886
+      },
+      {
+        "mode": 4,
+        "vina": -1.2,
+        "cnn_score": 0.0,
+        "cnn_affinity": 0.5843
+      },
+      {
+        "mode": 5,
+        "vina": -1.51,
+        "cnn_score": 0.0,
+        "cnn_affinity": 0.5436
+      },
+      {
+        "mode": 6,
+        "vina": 11.55,
+        "cnn_score": 0.0,
+        "cnn_affinity": 0.5182
+      },
+      {
+        "mode": 7,
+        "vina": -2.06,
+        "cnn_score": 0.0,
+        "cnn_affinity": 0.5012
+      },
+      {
+        "mode": 8,
+        "vina": -3.76,
+        "cnn_score": 0.0,
+        "cnn_affinity": 0.4781
+      },
+      {
+        "mode": 9,
+        "vina": -2.76,
+        "cnn_score": 0.0,
+        "cnn_affinity": 0.4601
+      }
+    ],
+    "status": "OK"
+  },
+  {
+    "name": "glucose",
+    "desc": "\u8d1f\u5bf9\u7167 (\u4eb2\u6c34\u5927\u5206\u5b50)",
+    "smiles": "OC[C@H]1OC(O)[C@H](O)[C@@H](O)[C@@H]1O",
+    "best_vina": -4.83,
+    "best_cnn_score": -0.05,
+    "best_cnn_affinity": 0.5816,
+    "n_poses": 9,
+    "all_poses": [
+      {
+        "mode": 1,
+        "vina": -4.83,
+        "cnn_score": -0.05,
+        "cnn_affinity": 0.5816
+      },
+      {
+        "mode": 2,
+        "vina": -3.12,
+        "cnn_score": -0.21,
+        "cnn_affinity": 0.5802
+      },
+      {
+        "mode": 3,
+        "vina": -5.58,
+        "cnn_score": -0.05,
+        "cnn_affinity": 0.5738
+      },
+      {
+        "mode": 4,
+        "vina": -5.41,
+        "cnn_score": -0.04,
+        "cnn_affinity": 0.572
+      },
+      {
+        "mode": 5,
+        "vina": -4.12,
+        "cnn_score": -0.05,
+        "cnn_affinity": 0.5699
+      },
+      {
+        "mode": 6,
+        "vina": -4.16,
+        "cnn_score": -0.03,
+        "cnn_affinity": 0.5685
+      },
+      {
+        "mode": 7,
+        "vina": -3.92,
+        "cnn_score": -0.22,
+        "cnn_affinity": 0.5619
+      },
+      {
+        "mode": 8,
+        "vina": -5.3,
+        "cnn_score": -0.23,
+        "cnn_affinity": 0.5571
+      },
+      {
+        "mode": 9,
+        "vina": -4.78,
+        "cnn_score": -0.2,
+        "cnn_affinity": 0.5558
+      }
+    ],
+    "status": "OK"
+  }
+]

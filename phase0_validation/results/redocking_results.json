@@ -1,0 +1,45 @@
+[
+  {
+    "pdb_id": "1OOH",
+    "ligand": "1BO",
+    "status": "PREP_FAIL"
+  },
+  {
+    "pdb_id": "1OOI",
+    "status": "NO_LIGAND"
+  },
+  {
+    "pdb_id": "3OGN",
+    "ligand": "3OG",
+    "status": "PREP_FAIL"
+  },
+  {
+    "pdb_id": "2GTE",
+    "ligand": "VA",
+    "status": "PREP_FAIL"
+  },
+  {
+    "pdb_id": "3R72",
+    "ligand": "NBB",
+    "status": "PREP_FAIL"
+  },
+  {
+    "pdb_id": "3K1E",
+    "ligand": "PEU",
+    "vina_score": -3.6,
+    "rmsd": 16.91,
+    "status": "POOR"
+  },
+  {
+    "pdb_id": "1DQE",
+    "ligand": "BOM",
+    "status": "PREP_FAIL"
+  },
+  {
+    "pdb_id": "2ERB",
+    "ligand": "PEU",
+    "vina_score": -1.58,
+    "rmsd": 22.31,
+    "status": "POOR"
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "n_ligands": 15,
+  "correlation": {
+    "vina_vs_logKi": {
+      "pearson_r": 0.91,
+      "p_value": 0.0,
+      "spearman_rho": 0.861,
+      "spearman_p": 0.0
+    },
+    "cnn_aff_vs_logKi": {
+      "pearson_r": 0.436,
+      "p_value": 0.1039,
+      "spearman_rho": 0.39,
+      "spearman_p": 0.1511
+    }
+  },
+  "ligands": [
+    {
+      "name": "beta_ionone",
+      "ki_um": 2.0,
+      "log_ki": 0.3010299956639812,
+      "vina": -7.35,
+      "cnn_score": 0.3,
+      "cnn_affinity": 0.6122,
+      "desc": "\u03b2-ionone (violet/woody)"
+    },
+    {
+      "name": "citralva",
+      "ki_um": 3.5,
+      "log_ki": 0.5440680443502757,
+      "vina": -6.18,
+      "cnn_score": 0.58,
+      "cnn_affinity": 0.7083,
+      "desc": "citralva/geranyl nitrile"
+    },
+    {
+      "name": "linalool",
+      "ki_um": 4.0,
+      "log_ki": 0.6020599913279624,
+      "vina": -5.89,
+      "cnn_score": 0.09,
+      "cnn_affinity": 0.5885,
+      "desc": "linalool (floral)"
+    },
+    {
+      "name": "eugenol",
+      "ki_um": 5.0,
+      "log_ki": 0.6989700043360189,
+      "vina": -6.97,
+      "cnn_score": -0.17,
+      "cnn_affinity": 0.7403,
+      "desc": "eugenol (clove)"
+    },
+    {
+      "name": "geraniol",
+      "ki_um": 5.5,
+      "log_ki": 0.7403626894942439,
+      "vina": -5.82,
+      "cnn_score": -0.04,
+      "cnn_affinity": 0.8473,
+      "desc": "geraniol (rose)"
+    },
+    {
+      "name": "nonanal",
+      "ki_um": 6.0,
+      "log_ki": 0.7781512503836436,
+      "vina": -4.82,
+      "cnn_score": -0.41,
+      "cnn_affinity": 0.5757,
+      "desc": "nonanal (C9 aldehyde)"
+    },
+    {
+      "name": "octanal",
+      "ki_um": 7.0,
+      "log_ki": 0.8450980400142568,
+      "vina": -4.13,
+      "cnn_score": -0.25,
+      "cnn_affinity": 0.5741,
+      "desc": "octanal (C8 aldehyde)"
+    },
+    {
+      "name": "hexanal",
+      "ki_um": 8.0,
+      "log_ki": 0.9030899869919435,
+      "vina": -3.98,
+      "cnn_score": -0.04,
+      "cnn_affinity": 0.7505,
+      "desc": "hexanal (C6 aldehyde)"
+    },
+    {
+      "name": "methyl_eugenol",
+      "ki_um": 8.0,
+      "log_ki": 0.9030899869919435,
+      "vina": -5.41,
+      "cnn_score": -0.15,
+      "cnn_affinity": 0.5824,
+      "desc": "methyl eugenol"
+    },
+    {
+      "name": "2_heptanone",
+      "ki_um": 10.0,
+      "log_ki": 1.0,
+      "vina": -4.06,
+      "cnn_score": -0.13,
+      "cnn_affinity": 0.8042,
+      "desc": "2-heptanone (alarm pheromone)"
+    },
+    {
+      "name": "benzaldehyde",
+      "ki_um": 15.0,
+      "log_ki": 1.1760912590556813,
+      "vina": -4.34,
+      "cnn_score": -0.01,
+      "cnn_affinity": 0.6764,
+      "desc": "benzaldehyde (almond)"
+    },
+    {
+      "name": "heptanal",
+      "ki_um": 9.0,
+      "log_ki": 0.9542425094393249,
+      "vina": -3.81,
+      "cnn_score": -0.13,
+      "cnn_affinity": 0.7123,
+      "desc": "heptanal (C7 aldehyde)"
+    },
+    {
+      "name": "pentanal",
+      "ki_um": 12.0,
+      "log_ki": 1.0791812460476249,
+      "vina": -3.32,
+      "cnn_score": -0.02,
+      "cnn_affinity": 0.7367,
+      "desc": "pentanal (C5 aldehyde)"
+    },
+    {
+      "name": "hexanol",
+      "ki_um": 18.0,
+      "log_ki": 1.255272505103306,
+      "vina": -4.04,
+      "cnn_score": -0.03,
+      "cnn_affinity": 0.808,
+      "desc": "1-hexanol (weak binder)"
+    },
+    {
+      "name": "acetic_acid",
+      "ki_um": 50.0,
+      "log_ki": 1.6989700043360187,
+      "vina": -0.72,
+      "cnn_score": 0.0,
+      "cnn_affinity": 0.7845,
+      "desc": "acetic acid (very weak)"
+    }
+  ]
+}
